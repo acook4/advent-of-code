@@ -5,3 +5,4 @@ This repository records my solutions for previous Advent of Code years, daily ch
 - [2023](https://adventofcode.com/2023)
 - [2024](https://adventofcode.com/2024)
 - [2025](https://adventofcode.com/2025)
+- [2026](https://adventofcode.com/2026)
